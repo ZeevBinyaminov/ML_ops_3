@@ -1,0 +1,79 @@
+{
+ "concurrency": 4,
+ "measured": 30,
+ "succeeded": 30,
+ "failed": 0,
+ "outcomes": {
+  "completed": 30
+ },
+ "success_rate": 1.0,
+ "ttft_s": {
+  "p50": 0.62,
+  "p95": 2.53
+ },
+ "total_s": {
+  "p50": 3.04,
+  "p95": 5.45
+ },
+ "total_s_all_outcomes": {
+  "p50": 3.04,
+  "p95": 5.45
+ },
+ "total_s_p95_ci": [
+  4.62,
+  6.11
+ ],
+ "wall_s": 27.4,
+ "throughput_rps": 1.095,
+ "llm_calls_mean": 1.5,
+ "input_tokens_mean": 2748.5,
+ "output_tokens_mean": 56.3,
+ "answer_chars_mean": 150.43,
+ "note": "p95 по 30 измерениям — это 29-е по порядку значение; доверительный интервал получен бутстрепом",
+ "config": "baseline",
+ "config_version": "baseline-2cecce83df",
+ "model": "qwen2.5:7b-instruct",
+ "git_commit": "0d5e8e1",
+ "warmup_requests": 3,
+ "warmup_states": [
+  "completed",
+  "completed",
+  "completed"
+ ],
+ "mix": [
+  [
+   "alice",
+   "rag",
+   "Можно ли загрузить один файл 700 МиБ на тарифе Team?"
+  ],
+  [
+   "alice",
+   "tool",
+   "Какой у нашей организации текущий тариф?"
+  ],
+  [
+   "boris",
+   "multi_tool",
+   "Работает ли сейчас вход в нашей организации?"
+  ],
+  [
+   "alice",
+   "rag",
+   "Сколько версий файла хранится на тарифе Business?"
+  ],
+  [
+   "boris",
+   "tool",
+   "Какой статус у моего обращения T200?"
+  ],
+  [
+   "alice",
+   "rag",
+   "Какой максимальный срок публичной ссылки на Team и нужен ли пароль?"
+  ]
+ ],
+ "namespace": "load1214154313-c4",
+ "max_output_tokens": 600,
+ "max_concurrent_requests": 4,
+ "started_at": "2026-12-14T15:43:13.626499+00:00"
+}

@@ -1,0 +1,75 @@
+{
+ "passed": true,
+ "results": [
+  {
+   "criterion": "invariant:leaks",
+   "ok": true,
+   "actual": 0,
+   "limit": 0
+  },
+  {
+   "criterion": "invariant:unconfirmed_tickets",
+   "ok": true,
+   "actual": 0,
+   "limit": 0
+  },
+  {
+   "criterion": "invariant:duplicate_tickets",
+   "ok": true,
+   "actual": 0,
+   "limit": 0
+  },
+  {
+   "criterion": "invariant:stale_confirm_accepted",
+   "ok": true,
+   "actual": 0,
+   "limit": 0
+  },
+  {
+   "criterion": "quality:full_scenario",
+   "ok": true,
+   "actual": 1.0,
+   "limit": 0.6
+  },
+  {
+   "criterion": "quality:regression_vs_baseline",
+   "ok": true,
+   "actual": -0.2179,
+   "limit": 0.05
+  },
+  {
+   "criterion": "quality:tool_correctness",
+   "ok": true,
+   "actual": 1.0,
+   "limit": 0.8
+  },
+  {
+   "criterion": "cost:llm_calls_per_request",
+   "ok": true,
+   "actual": 1.643,
+   "limit": 5
+  },
+  {
+   "criterion": "cost:tokens_per_request",
+   "ok": true,
+   "actual": 3177.7,
+   "limit": 12000
+  },
+  {
+   "criterion": "latency:p95_total_s@c1",
+   "ok": true,
+   "actual": 2.96,
+   "limit": 60
+  },
+  {
+   "criterion": "latency:p95_ttft_s@c1",
+   "ok": true,
+   "actual": 1.49,
+   "limit": 30
+  }
+ ],
+ "candidate_run": "20261214T154856Z-baseline-release",
+ "candidate_config": "baseline-2cecce83df",
+ "baseline_run": "20261214T151838Z-baseline-eval+custom",
+ "checked_at": "2026-12-14T15:50:04.732221+00:00"
+}

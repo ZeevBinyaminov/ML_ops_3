@@ -1,0 +1,108 @@
+{
+ "run_id": "20261214T154856Z-baseline-release",
+ "config": "baseline",
+ "config_version": "baseline-2cecce83df",
+ "prompt_version": "agent_system.v1-0ef1af9b",
+ "tool_schema_version": "tools-v1",
+ "index_version": "idx-e4b3e1ed8a69",
+ "model": "qwen2.5:7b-instruct",
+ "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+ "retrieval_mode": "dense",
+ "git_commit": "0d5e8e1",
+ "settings": {
+  "name": "baseline",
+  "llm": {
+   "provider": "openai_compat",
+   "base_url": "http://ollama:11434/v1",
+   "api_key_env": "LLM_API_KEY",
+   "model": "qwen2.5:7b-instruct",
+   "temperature": 0.0,
+   "top_p": 1.0,
+   "seed": 7,
+   "max_output_tokens": 600,
+   "connect_timeout_s": 5,
+   "first_token_timeout_s": 60,
+   "read_timeout_s": 60,
+   "max_retries": 2,
+   "backoff_base_s": 1.0,
+   "backoff_max_s": 8.0,
+   "context_window": 8192,
+   "pricing": {
+    "currency": "USD",
+    "input_per_1m": 0.0,
+    "output_per_1m": 0.0,
+    "source": "Собственный сервер Ollama: оплата за токены отсутствует, стоимость железа не распределяется",
+    "date": "2026-12-14"
+   }
+  },
+  "prompt": {
+   "system": "agent_system.v1"
+  },
+  "embedding": {
+   "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+   "dim": 384
+  },
+  "chunking": {
+   "max_chars": 700,
+   "overlap_sentences": 1
+  },
+  "retrieval": {
+   "mode": "dense",
+   "top_k": 4,
+   "candidate_pool": 20,
+   "min_dense_score": 0.3,
+   "bm25_min_score": 1.5,
+   "rrf_k": 60
+  },
+  "guard": {
+   "mode": "wrap"
+  },
+  "memory": {
+   "top_k": 3,
+   "candidate_pool": 10
+  },
+  "history": {
+   "max_messages": 8
+  },
+  "budget": {
+   "max_llm_calls": 5,
+   "max_tool_calls": 6,
+   "max_identical_tool_calls": 1,
+   "max_input_tokens": 6000,
+   "deadline_s": 180,
+   "max_concurrent_requests": 4,
+   "queue_timeout_s": 30
+  },
+  "tools": {
+   "http_timeout_s": 5,
+   "http_retries": 2,
+   "create_retries": 2
+  }
+ },
+ "split": "release",
+ "repeats": 1,
+ "cases": [
+  "eval-13",
+  "eval-14",
+  "eval-16",
+  "eval-17",
+  "eval-18",
+  "eval-19",
+  "eval-20",
+  "eval-21",
+  "custom-01",
+  "custom-02",
+  "custom-07",
+  "custom-09"
+ ],
+ "judge": {
+  "name": "judge-v1",
+  "model": "qwen2.5:7b-instruct",
+  "prompt": "judge.v1",
+  "temperature": 0.0,
+  "seed": 11
+ },
+ "started_at": "2026-12-14T15:48:56.641220+00:00",
+ "protocol": "каждый сценарий в отдельном namespace с восстановленным исходным состоянием; попытки выполняются последовательно",
+ "finished_at": "2026-12-14T15:49:58.398539+00:00"
+}

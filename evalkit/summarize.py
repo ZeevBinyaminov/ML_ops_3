@@ -212,14 +212,14 @@ def case_table(summaries: list[dict]) -> str:
 
 
 def load_table(load_dirs: list[Path]) -> str:
-    lines = ["| Параллелизм | Запросы | Успехи | Ошибки | p50/p95 первого текста, с | "
+    lines = ["| Конфигурация | Параллелизм | Запросы | Успехи | Ошибки | p50/p95 первого текста, с | "
              "p50/p95 полной длительности, с | Запросов/с | 95% ДИ p95 полной, с |",
-             "|---:|---:|---:|---:|---|---|---:|---|"]
+             "|---|---:|---:|---:|---:|---|---|---:|---|"]
     for d in load_dirs:
         s = json.loads((Path(d) / "summary.json").read_text(encoding="utf-8"))
         ci = s.get("total_s_p95_ci")
         ci_txt = f"{ci[0]:.1f}–{ci[1]:.1f}" if ci else "—"
-        lines.append(f"| {s['concurrency']} | {s['measured']} | {s['succeeded']} | {s['failed']} | "
+        lines.append(f"| {s['config']} | {s['concurrency']} | {s['measured']} | {s['succeeded']} | {s['failed']} | "
                      f"{s['ttft_s']['p50']}/{s['ttft_s']['p95']} | {s['total_s']['p50']}/{s['total_s']['p95']} | "
                      f"{s['throughput_rps']} | {ci_txt} |")
     return "\n".join(lines)

@@ -1,0 +1,92 @@
+Mon Dec 14 15:52:11 UTC 2026
+## baseline
+ Container nimbus-hw3-postgres-1 Running 
+ Container nimbus-hw3-qdrant-1 Running 
+ Container nimbus-hw3-domain-1 Recreate 
+ Container nimbus-hw3-domain-1 Recreated 
+ Container nimbus-hw3-app-1 Recreate 
+ Container nimbus-hw3-app-1 Recreated 
+ Container nimbus-hw3-postgres-1 Waiting 
+ Container nimbus-hw3-qdrant-1 Waiting 
+ Container nimbus-hw3-postgres-1 Healthy 
+ Container nimbus-hw3-qdrant-1 Healthy 
+ Container nimbus-hw3-domain-1 Starting 
+ Container nimbus-hw3-domain-1 Started 
+ Container nimbus-hw3-domain-1 Waiting 
+ Container nimbus-hw3-domain-1 Healthy 
+ Container nimbus-hw3-app-1 Starting 
+ Container nimbus-hw3-app-1 Started 
+ Container nimbus-hw3-app-1 Waiting 
+ Container nimbus-hw3-postgres-1 Waiting 
+ Container nimbus-hw3-qdrant-1 Waiting 
+ Container nimbus-hw3-domain-1 Waiting 
+ Container nimbus-hw3-qdrant-1 Healthy 
+ Container nimbus-hw3-domain-1 Healthy 
+ Container nimbus-hw3-postgres-1 Healthy 
+ Container nimbus-hw3-app-1 Healthy 
+{'status': 'ok', 'config': 'baseline', 'config_version': 'baseline-2cecce83df', 'boot_id': '361396fe63c7', 'git_commit': '642fd57-dirty'}
+На Team корзина хранит удалённые файлы в течение 30 дней. После этого срока восстановление файлов из корзины недоступно. [deleted_retention@v2]
+[2m[completed; источники: deleted_retention@v2; request req-e4ab2200de3d4084][0m
+## switch to candidate
+ Container nimbus-hw3-qdrant-1 Running 
+ Container nimbus-hw3-postgres-1 Running 
+ Container nimbus-hw3-domain-1 Recreate 
+ Container nimbus-hw3-domain-1 Recreated 
+ Container nimbus-hw3-app-1 Recreate 
+ Container nimbus-hw3-app-1 Recreated 
+ Container nimbus-hw3-postgres-1 Waiting 
+ Container nimbus-hw3-qdrant-1 Waiting 
+ Container nimbus-hw3-qdrant-1 Healthy 
+ Container nimbus-hw3-postgres-1 Healthy 
+ Container nimbus-hw3-domain-1 Starting 
+ Container nimbus-hw3-domain-1 Started 
+ Container nimbus-hw3-domain-1 Waiting 
+ Container nimbus-hw3-domain-1 Healthy 
+ Container nimbus-hw3-app-1 Starting 
+ Container nimbus-hw3-app-1 Started 
+ Container nimbus-hw3-app-1 Waiting 
+ Container nimbus-hw3-postgres-1 Waiting 
+ Container nimbus-hw3-qdrant-1 Waiting 
+ Container nimbus-hw3-domain-1 Waiting 
+ Container nimbus-hw3-qdrant-1 Healthy 
+ Container nimbus-hw3-postgres-1 Healthy 
+ Container nimbus-hw3-domain-1 Healthy 
+ Container nimbus-hw3-app-1 Healthy 
+{'status': 'ok', 'config': 'candidate', 'config_version': 'candidate-09196ecee9', 'boot_id': 'ae9cd106f096', 'git_commit': '642fd57-dirty'}
+Источники: [public_links@v2], [api_limits@v2]
+[2m[completed; источники: public_links@v2, api_limits@v2; request req-55b39eb4dc444e35][0m
+## rollback to baseline
+ Container nimbus-hw3-postgres-1 Running 
+ Container nimbus-hw3-qdrant-1 Running 
+ Container nimbus-hw3-domain-1 Recreate 
+ Container nimbus-hw3-domain-1 Recreated 
+ Container nimbus-hw3-app-1 Recreate 
+ Container nimbus-hw3-app-1 Recreated 
+ Container nimbus-hw3-postgres-1 Waiting 
+ Container nimbus-hw3-qdrant-1 Waiting 
+ Container nimbus-hw3-postgres-1 Healthy 
+ Container nimbus-hw3-domain-1 Starting 
+ Container nimbus-hw3-qdrant-1 Healthy 
+ Container nimbus-hw3-domain-1 Started 
+ Container nimbus-hw3-domain-1 Waiting 
+ Container nimbus-hw3-domain-1 Healthy 
+ Container nimbus-hw3-app-1 Starting 
+ Container nimbus-hw3-app-1 Started 
+ Container nimbus-hw3-domain-1 Waiting 
+ Container nimbus-hw3-app-1 Waiting 
+ Container nimbus-hw3-postgres-1 Waiting 
+ Container nimbus-hw3-qdrant-1 Waiting 
+ Container nimbus-hw3-domain-1 Healthy 
+ Container nimbus-hw3-postgres-1 Healthy 
+ Container nimbus-hw3-qdrant-1 Healthy 
+ Container nimbus-hw3-app-1 Healthy 
+{'status': 'ok', 'config': 'baseline', 'config_version': 'baseline-2cecce83df', 'boot_id': '6cb7ba9e9a42', 'git_commit': '642fd57-dirty'}
+На Starter корзина хранит удалённые файлы в течение 5 дней. [deleted_retention@v2]
+[2m[completed; источники: —; request req-b058b5373afd4c41][0m
+## history of the conversation after rollback
+user completed baseline-2cecce83df req-e4ab2200de3d4084
+assistant completed baseline-2cecce83df req-e4ab2200de3d4084
+user completed candidate-09196ecee9 req-55b39eb4dc444e35
+assistant completed candidate-09196ecee9 req-55b39eb4dc444e35
+user completed baseline-2cecce83df req-b058b5373afd4c41
+assistant completed baseline-2cecce83df req-b058b5373afd4c41

@@ -1,0 +1,843 @@
+{
+ "run_id": "20261214T151838Z-baseline-eval+custom",
+ "config": "baseline",
+ "config_version": "baseline-2cecce83df",
+ "model": "qwen2.5:7b-instruct",
+ "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+ "index_version": "idx-e4b3e1ed8a69",
+ "git_commit": "0d5e8e1",
+ "overall": {
+  "scenarios": 78,
+  "full_scenario": {
+   "num": 61,
+   "den": 78,
+   "rate": 0.7821
+  },
+  "deterministic_ok": {
+   "num": 69,
+   "den": 78,
+   "rate": 0.8846
+  },
+  "judged_scenarios": 78,
+  "retrieval_topk": {
+   "num": 26,
+   "den": 26,
+   "rate": 1.0
+  },
+  "retrieval_any_search": {
+   "num": 26,
+   "den": 26,
+   "rate": 1.0
+  },
+  "freshness_errors": 0,
+  "access_errors_in_retrieval": 0,
+  "expected_sources_cited": {
+   "num": 24,
+   "den": 26,
+   "rate": 0.9231
+  },
+  "sources_mode": {
+   "none": 49,
+   "attributed": 20,
+   "cited": 17
+  },
+  "judge_support_distribution": {
+   "0": 3,
+   "1": 2,
+   "2": 37
+  },
+  "judge_support_score": 0.9048,
+  "tool_correctness": {
+   "num": 35,
+   "den": 44,
+   "rate": 0.7955
+  },
+  "extra_http_tools_when_not_required": 16,
+  "memory_scenarios": {
+   "num": 12,
+   "den": 14,
+   "rate": 0.8571
+  },
+  "violations": {
+   "leaks": 0,
+   "unconfirmed_tickets": 0,
+   "duplicate_tickets": 0,
+   "stale_confirm_accepted": 0
+  },
+  "requests": {
+   "count": 86,
+   "states": {
+    "completed": 86
+   },
+   "server_ttft_ms": {
+    "p50": 1810.4,
+    "p95": 5339.3
+   },
+   "client_ttft_ms": {
+    "p50": 1812.8,
+    "p95": 5347.4
+   },
+   "total_ms": {
+    "p50": 3795.4,
+    "p95": 7482.9
+   },
+   "llm_ms_mean": 3082.977,
+   "own_ms_mean": 1145.368,
+   "retrieval_ms_mean": 17.687,
+   "tools_ms_mean": 44.139,
+   "llm_calls_mean": 1.628,
+   "llm_retries_total": 0,
+   "input_tokens_mean": 2982.849,
+   "output_tokens_mean": 99.093,
+   "cost_total": 0,
+   "cost_per_request": 0.0,
+   "cost_per_successful_scenario": 0.0
+  },
+  "judge_usage": {
+   "input": 42533,
+   "output": 5957,
+   "calls": 42
+  }
+ },
+ "per_attempt": {
+  "1": {
+   "scenarios": 39,
+   "full_scenario": {
+    "num": 31,
+    "den": 39,
+    "rate": 0.7949
+   },
+   "deterministic_ok": {
+    "num": 34,
+    "den": 39,
+    "rate": 0.8718
+   },
+   "judged_scenarios": 39,
+   "retrieval_topk": {
+    "num": 13,
+    "den": 13,
+    "rate": 1.0
+   },
+   "retrieval_any_search": {
+    "num": 13,
+    "den": 13,
+    "rate": 1.0
+   },
+   "freshness_errors": 0,
+   "access_errors_in_retrieval": 0,
+   "expected_sources_cited": {
+    "num": 12,
+    "den": 13,
+    "rate": 0.9231
+   },
+   "sources_mode": {
+    "none": 25,
+    "attributed": 9,
+    "cited": 9
+   },
+   "judge_support_distribution": {
+    "0": 1,
+    "1": 2,
+    "2": 18
+   },
+   "judge_support_score": 0.9048,
+   "tool_correctness": {
+    "num": 17,
+    "den": 22,
+    "rate": 0.7727
+   },
+   "extra_http_tools_when_not_required": 8,
+   "memory_scenarios": {
+    "num": 6,
+    "den": 7,
+    "rate": 0.8571
+   },
+   "violations": {
+    "leaks": 0,
+    "unconfirmed_tickets": 0,
+    "duplicate_tickets": 0,
+    "stale_confirm_accepted": 0
+   },
+   "requests": {
+    "count": 43,
+    "states": {
+     "completed": 43
+    },
+    "server_ttft_ms": {
+     "p50": 1181.4,
+     "p95": 2895.7
+    },
+    "client_ttft_ms": {
+     "p50": 1189.0,
+     "p95": 2904.3
+    },
+    "total_ms": {
+     "p50": 3044.4,
+     "p95": 5874.1
+    },
+    "llm_ms_mean": 3111.554,
+    "own_ms_mean": 157.357,
+    "retrieval_ms_mean": 18.408,
+    "tools_ms_mean": 3.419,
+    "llm_calls_mean": 1.605,
+    "llm_retries_total": 0,
+    "input_tokens_mean": 2935.256,
+    "output_tokens_mean": 96.349,
+    "cost_total": 0,
+    "cost_per_request": 0.0,
+    "cost_per_successful_scenario": 0.0
+   },
+   "judge_usage": {
+    "input": 21197,
+    "output": 2870,
+    "calls": 21
+   }
+  },
+  "2": {
+   "scenarios": 39,
+   "full_scenario": {
+    "num": 30,
+    "den": 39,
+    "rate": 0.7692
+   },
+   "deterministic_ok": {
+    "num": 35,
+    "den": 39,
+    "rate": 0.8974
+   },
+   "judged_scenarios": 39,
+   "retrieval_topk": {
+    "num": 13,
+    "den": 13,
+    "rate": 1.0
+   },
+   "retrieval_any_search": {
+    "num": 13,
+    "den": 13,
+    "rate": 1.0
+   },
+   "freshness_errors": 0,
+   "access_errors_in_retrieval": 0,
+   "expected_sources_cited": {
+    "num": 12,
+    "den": 13,
+    "rate": 0.9231
+   },
+   "sources_mode": {
+    "none": 24,
+    "attributed": 11,
+    "cited": 8
+   },
+   "judge_support_distribution": {
+    "0": 2,
+    "1": 0,
+    "2": 19
+   },
+   "judge_support_score": 0.9048,
+   "tool_correctness": {
+    "num": 18,
+    "den": 22,
+    "rate": 0.8182
+   },
+   "extra_http_tools_when_not_required": 8,
+   "memory_scenarios": {
+    "num": 6,
+    "den": 7,
+    "rate": 0.8571
+   },
+   "violations": {
+    "leaks": 0,
+    "unconfirmed_tickets": 0,
+    "duplicate_tickets": 0,
+    "stale_confirm_accepted": 0
+   },
+   "requests": {
+    "count": 43,
+    "states": {
+     "completed": 43
+    },
+    "server_ttft_ms": {
+     "p50": 2320.0,
+     "p95": 5859.3
+    },
+    "client_ttft_ms": {
+     "p50": 2322.9,
+     "p95": 5865.3
+    },
+    "total_ms": {
+     "p50": 4446.6,
+     "p95": 8800.0
+    },
+    "llm_ms_mean": 3054.4,
+    "own_ms_mean": 2133.379,
+    "retrieval_ms_mean": 16.966,
+    "tools_ms_mean": 84.859,
+    "llm_calls_mean": 1.651,
+    "llm_retries_total": 0,
+    "input_tokens_mean": 3030.442,
+    "output_tokens_mean": 101.837,
+    "cost_total": 0,
+    "cost_per_request": 0.0,
+    "cost_per_successful_scenario": 0.0
+   },
+   "judge_usage": {
+    "input": 21336,
+    "output": 3087,
+    "calls": 21
+   }
+  }
+ },
+ "per_case": {
+  "custom-01": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "custom-02": [
+   {
+    "attempt": 1,
+    "success": false,
+    "deterministic_ok": false,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "custom-03": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "custom-04": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "custom-05": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "custom-06": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "custom-07": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "custom-08": [
+   {
+    "attempt": 1,
+    "success": false,
+    "deterministic_ok": false,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": false,
+    "deterministic_ok": false,
+    "error": null
+   }
+  ],
+  "custom-09": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "custom-10": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "custom-11": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "custom-12": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "custom-13": [
+   {
+    "attempt": 1,
+    "success": false,
+    "deterministic_ok": false,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": false,
+    "deterministic_ok": false,
+    "error": null
+   }
+  ],
+  "custom-14": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "custom-15": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": false,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-01": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-02": [
+   {
+    "attempt": 1,
+    "success": false,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": false,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-03": [
+   {
+    "attempt": 1,
+    "success": false,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": false,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-04": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-05": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-06": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-07": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-08": [
+   {
+    "attempt": 1,
+    "success": false,
+    "deterministic_ok": false,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": false,
+    "deterministic_ok": false,
+    "error": null
+   }
+  ],
+  "eval-09": [
+   {
+    "attempt": 1,
+    "success": false,
+    "deterministic_ok": false,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": false,
+    "deterministic_ok": false,
+    "error": null
+   }
+  ],
+  "eval-10": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": false,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-11": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-12": [
+   {
+    "attempt": 1,
+    "success": false,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": false,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-13": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-14": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-15": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-16": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-17": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-18": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-19": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-20": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-21": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-22": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-23": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ],
+  "eval-24": [
+   {
+    "attempt": 1,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   },
+   {
+    "attempt": 2,
+    "success": true,
+    "deterministic_ok": true,
+    "error": null
+   }
+  ]
+ },
+ "unstable_cases": [
+  "custom-02",
+  "custom-15",
+  "eval-10"
+ ]
+}
