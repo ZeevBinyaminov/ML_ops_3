@@ -95,7 +95,6 @@ demo-update: env
 
 release-check: env
 	$(COMPOSE) build domain
-	@mkdir -p results/release
 	$(TOOLS) pytest -q --junitxml=results/release/offline-$(GIT_COMMIT).xml
 
 release-check-live: env

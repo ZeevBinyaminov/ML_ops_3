@@ -122,6 +122,7 @@ services:
       DOMAIN_TEST_DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/nimbus_domain_test
     volumes:
       - ./results:/app/results
+      - ./reports:/app/reports
       - ./data:/app/data:ro
       - ./configs:/app/configs:ro
       - ./prompts:/app/prompts:ro
