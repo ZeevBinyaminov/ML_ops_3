@@ -92,6 +92,7 @@ services:
 
   app:
     image: nimbus-hw3-app:local
+    pull_policy: never
     restart: unless-stopped
     environment: *app-env
     volumes:
@@ -113,6 +114,7 @@ services:
 
   tools:
     image: nimbus-hw3-app:local
+    pull_policy: never
     profiles: ["tools"]
     environment:
       <<: *app-env
