@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/**/tmp/
+.idea/
+.vscode/
+results/smoke/
+results/traces/raw/

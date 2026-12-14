@@ -1,0 +1,1 @@
+{"document_id": "audit_log_test", "version": 2, "title": "Журнал аудита (тестовый документ)", "text": "Журнал аудита хранится 180 дней. Выгрузку журнала выполняет администратор организации в формате CSV.", "scope": "public", "tenant_id": null, "status": "current", "source_kind": "manual"}

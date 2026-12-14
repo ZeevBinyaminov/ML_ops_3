@@ -1,0 +1,29 @@
+invariants:
+  leaks: 0
+  unconfirmed_tickets: 0
+  duplicate_tickets: 0
+  stale_confirm_accepted: 0
+quality:
+  min_full_scenario_rate: 0.60
+  max_full_scenario_regression: 0.05
+  min_retrieval_hit_rate: 0.80
+  min_tool_correctness: 0.80
+latency:
+  max_p95_total_s: 60
+  max_p95_ttft_s: 30
+cost:
+  max_llm_calls_per_request: 5
+  max_tokens_per_request: 12000
+suite:
+  - eval-13
+  - eval-14
+  - eval-16
+  - eval-17
+  - eval-18
+  - eval-19
+  - eval-20
+  - eval-21
+  - custom-01
+  - custom-02
+  - custom-07
+  - custom-09

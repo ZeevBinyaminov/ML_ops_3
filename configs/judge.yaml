@@ -1,0 +1,9 @@
+name: judge-v1
+base_url: ${LLM_BASE_URL:-http://ollama:11434/v1}
+api_key_env: LLM_API_KEY
+model: ${JUDGE_MODEL:-qwen2.5:7b-instruct}
+temperature: 0.0
+seed: 11
+max_output_tokens: 700
+timeout_s: 180
+prompt: judge.v1

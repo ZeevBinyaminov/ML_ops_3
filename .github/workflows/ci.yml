@@ -1,0 +1,45 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      config:
+        description: "Config for the live LLM stage"
+        default: candidate
+        required: true
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate fixtures
+        run: python3 tools/validate_data.py
+      - name: Tests on the simulator
+        run: |
+          cp .env.example .env
+          make test LLM=none
+
+  live:
+    if: github.event_name == 'workflow_dispatch'
+    needs: offline
+    runs-on: [self-hosted, gpu]
+    environment: llm-evaluation
+    steps:
+      - uses: actions/checkout@v4
+      - name: Live release suite with the real model
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: |
+          cp .env.example .env
+          make up PROFILE=gpu
+          make llm-pull
+          make seed
+          make release-check-live CONFIG=${{ inputs.config }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-results
+          path: results/

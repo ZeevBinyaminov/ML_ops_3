@@ -1,0 +1,6 @@
+extends: baseline
+name: candidate
+description: Гибридный поиск (dense + BM25, слияние RRF); остальное как в baseline.
+
+retrieval:
+  mode: hybrid
